@@ -1,7 +1,7 @@
 namespace education_diagram;
 
 import std;
-import .internal.core;
+import .internal.education_diagram_core;
 
 struct GraphDiagram {
     ok:         bool = false,
@@ -22,7 +22,7 @@ fn draw_graph(nodes: i64, src: const i64[:], dst: const i64[:], edges: i64, allo
         return GraphDiagram { ok: false, rc: 1, .. };
     }
     for i in 0..edges {
-        if !core::in_nodes(src[i], nodes) || !core::in_nodes(dst[i], nodes) {
+        if !education_diagram_core::in_nodes(src[i], nodes) || !education_diagram_core::in_nodes(dst[i], nodes) {
             return GraphDiagram { ok: false, rc: 2, .. };
         }
         if !allow_self_loop && src[i] == dst[i] {

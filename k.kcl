@@ -1,6 +1,6 @@
 package {
     name = "education_diagram"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1977 K 图示描述输出 (行业与生态 / 开发者文档与教学)"

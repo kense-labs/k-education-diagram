@@ -1,4 +1,4 @@
-namespace core;
+namespace education_diagram_core;
 
 import std;
 
