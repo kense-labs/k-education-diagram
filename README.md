@@ -1,6 +1,6 @@
 # k-education-diagram
 
-K1977 · 图示描述输出 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1977 · 图示描述输出 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 教学有向图示描述验证与拓扑统计器，校验边端点索引越界与自环限制，输出节点数、边数与总出度。
 
@@ -11,7 +11,7 @@ K1977 · 图示描述输出 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import education_diagram;`：
 
 ```sh
-k add kense-labs/k-education-diagram --version "^0.1.0"
+k add kense-labs/k-education-diagram --version "^0.1.1"
 k lock
 k audit
 ```
