@@ -10,14 +10,14 @@ struct GraphDiagram {
     edge_count: i64  = 0,
 }
 
-fn diagram_diagnostic(rc: i64) -> const u8[:] {
+inline fn diagram_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_graph_node_or_edge_count"; }
     if rc == 2 { return "edge_endpoint_out_of_range"; }
     return "self_loop_disallowed_in_diagram";
 }
 
-fn draw_graph(nodes: i64, src: const i64[:], dst: const i64[:], edges: i64, allow_self_loop: bool) -> GraphDiagram {
+inline fn draw_graph(nodes: i64, src: const i64[:], dst: const i64[:], edges: i64, allow_self_loop: bool) -> GraphDiagram {
     if nodes <= 0 || edges < 0 || edges > src.len || edges > dst.len {
         return GraphDiagram { ok: false, rc: 1, .. };
     }
